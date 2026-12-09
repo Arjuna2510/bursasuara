@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.21.2","ws":"^8.18.0"},"description":"BursaSuara — a crypto voice hotline: a Twilio Conversation Relay voice AI agent that answers live BNB Chain market questions by phone.","license":"MIT","main":"src/server.js","name":"bursasuara","scripts":{"start":"node src/server.js","test":"node test/mock-call.js"},"type":"commonjs","version":"0.1.0"}

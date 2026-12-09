@@ -1,0 +1,8 @@
+node_modules/
+hidden_files/
+agent_notes/
+briefs/
+crons/
+files/
+references/
+.env
